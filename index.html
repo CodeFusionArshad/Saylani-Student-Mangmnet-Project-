@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Social Media Posting System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header" class="hidden">
+  <div class="welcome" id="welcomeUser"></div>
+  <button id="logoutBtn">Logout</button>
+</header>
+
+<main id="mainContent">
+
+  <!-- Authentication Section -->
+  <section id="authSection">
+    <h2>Sign Up</h2>
+    <form id="signupForm">
+      <label>Name:<br /><input type="text" id="signupName" required /></label><br />
+      <label>Email:<br/><input type="email" id="signupEmail" required /></label><br />
+      <label>Password:<br/><input type="password" id="signupPassword" required /></label><br />
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <hr />
+
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label>Email:<br/><input type="email" id="loginEmail" required /></label><br />
+      <label>Password:<br/><input type="password" id="loginPassword" required /></label><br />
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <!-- Navigation -->
+  <div id="navigation" class="hidden">
+    <button id="homeTabBtn" class="active">Home</button>
+    <button id="dashboardTabBtn">Dashboard</button>
+  </div>
+
+  <!-- Home Section (All Posts) -->
+  <section id="homeSection" class="visible"></section>
+
+  <!-- Dashboard Section (User's Posts) -->
+  <section id="dashboardSection" class="hidden">
+    <button id="newPostBtn">New Post</button>
+    <form id="postForm" class="hidden">
+      <textarea id="postText" rows="3" placeholder="What's on your mind?" required></textarea>
+      <input type="text" id="postImageUrl" placeholder="Image URL (optional)" />
+      <button type="submit">Post</button>
+      <button type="button" id="cancelPostBtn">Cancel</button>
+    </form>
+    <div id="dashboardPostsContainer"></div>
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
